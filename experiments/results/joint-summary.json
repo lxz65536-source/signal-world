@@ -1,0 +1,226 @@
+[
+  {
+    "probe": 144,
+    "pulse": 0.04,
+    "n": 2048,
+    "online": {
+      "formed": 607,
+      "matched": 98,
+      "exact": 81,
+      "lossRate": 12.326789088547093,
+      "gain": 0.9753974509655835
+    },
+    "erase": {
+      "formed": 607,
+      "matched": 59,
+      "exact": 50,
+      "lossRate": 18.477518107387183,
+      "gain": 1.0
+    },
+    "no_shock": {
+      "formed": 607,
+      "matched": 309,
+      "exact": 259,
+      "lossRate": 0.0,
+      "gain": 0.9753974509655835
+    },
+    "no_tone": {
+      "formed": 0,
+      "matched": 0,
+      "exact": 0,
+      "lossRate": 12.342732112953906,
+      "gain": 0.9753418924971533
+    },
+    "pairedExact": [
+      1.513671875,
+      1.025390625,
+      2.05078125
+    ],
+    "online_only": 31,
+    "erase_only": 0,
+    "affectedByTone": 872,
+    "witness": 21000033,
+    "reversed": null,
+    "any_online": 21000025,
+    "eraseOne": 0,
+    "keepOne": 29
+  },
+  {
+    "probe": 12385805,
+    "pulse": 0.04,
+    "n": 2048,
+    "online": {
+      "formed": 516,
+      "matched": 114,
+      "exact": 114,
+      "lossRate": 12.303841567637832,
+      "gain": 0.975369139514439
+    },
+    "erase": {
+      "formed": 516,
+      "matched": 105,
+      "exact": 105,
+      "lossRate": 18.434245452859294,
+      "gain": 1.0
+    },
+    "no_shock": {
+      "formed": 516,
+      "matched": 228,
+      "exact": 228,
+      "lossRate": 0.0,
+      "gain": 0.975369139514439
+    },
+    "no_tone": {
+      "formed": 0,
+      "matched": 0,
+      "exact": 0,
+      "lossRate": 12.342732112953906,
+      "gain": 0.9753418924971533
+    },
+    "pairedExact": [
+      0.439453125,
+      0.1953125,
+      0.732421875
+    ],
+    "online_only": 9,
+    "erase_only": 0,
+    "affectedByTone": 1117,
+    "witness": 21000117,
+    "reversed": null,
+    "any_online": 21000004,
+    "eraseOne": 0,
+    "keepOne": 8
+  },
+  {
+    "probe": 391,
+    "pulse": 0.04,
+    "n": 2048,
+    "online": {
+      "formed": 521,
+      "matched": 4,
+      "exact": 0,
+      "lossRate": 12.335521096074693,
+      "gain": 0.9753487871137911
+    },
+    "erase": {
+      "formed": 521,
+      "matched": 2,
+      "exact": 0,
+      "lossRate": 18.480762583001916,
+      "gain": 1.0
+    },
+    "no_shock": {
+      "formed": 521,
+      "matched": 60,
+      "exact": 46,
+      "lossRate": 0.0,
+      "gain": 0.9753487871137911
+    },
+    "no_tone": {
+      "formed": 0,
+      "matched": 0,
+      "exact": 0,
+      "lossRate": 12.342732112953906,
+      "gain": 0.9753418924971533
+    },
+    "pairedExact": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "online_only": 0,
+    "erase_only": 0,
+    "affectedByTone": 980,
+    "witness": null,
+    "reversed": null,
+    "any_online": null
+  },
+  {
+    "probe": 0,
+    "pulse": 0.04,
+    "n": 2048,
+    "online": {
+      "formed": 63,
+      "matched": 0,
+      "exact": 0,
+      "lossRate": 12.307409855575454,
+      "gain": 0.9754941202527017
+    },
+    "erase": {
+      "formed": 63,
+      "matched": 0,
+      "exact": 0,
+      "lossRate": 18.38253776736557,
+      "gain": 1.0
+    },
+    "no_shock": {
+      "formed": 63,
+      "matched": 9,
+      "exact": 5,
+      "lossRate": 0.0,
+      "gain": 0.9754941202527017
+    },
+    "no_tone": {
+      "formed": 0,
+      "matched": 0,
+      "exact": 0,
+      "lossRate": 12.342732112953906,
+      "gain": 0.9753418924971533
+    },
+    "pairedExact": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "online_only": 0,
+    "erase_only": 0,
+    "affectedByTone": 1324,
+    "witness": null,
+    "reversed": null,
+    "any_online": null
+  },
+  {
+    "probe": 0,
+    "pulse": 0.01,
+    "n": 2048,
+    "online": {
+      "formed": 56,
+      "matched": 3,
+      "exact": 3,
+      "lossRate": 3.690042364901764,
+      "gain": 0.9663453620053618
+    },
+    "erase": {
+      "formed": 56,
+      "matched": 3,
+      "exact": 3,
+      "lossRate": 4.876608649314521,
+      "gain": 1.0
+    },
+    "no_shock": {
+      "formed": 56,
+      "matched": 7,
+      "exact": 5,
+      "lossRate": 0.0,
+      "gain": 0.9663453620053618
+    },
+    "no_tone": {
+      "formed": 0,
+      "matched": 0,
+      "exact": 0,
+      "lossRate": 3.7137838018310902,
+      "gain": 0.9661895771712095
+    },
+    "pairedExact": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "online_only": 0,
+    "erase_only": 0,
+    "affectedByTone": 772,
+    "witness": null,
+    "reversed": null,
+    "any_online": 21000145
+  }
+]

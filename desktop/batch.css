@@ -1,0 +1,31 @@
+#batch-dialog{width:min(960px,94vw);max-height:90dvh;overflow:auto;font-variant-numeric:tabular-nums}
+#batch-dialog .title{margin-bottom:7px}
+.batch-config{display:inline-block;background:var(--soft);color:#6051bb;border-radius:7px;padding:5px 10px;font-size:12px;margin:12px 0 18px}
+#batch-form fieldset{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:12px;border:0;padding:0;margin:0;min-width:0}
+#batch-form label{display:grid;gap:6px;font-size:13px;color:#53596d;min-width:0}
+#batch-form input,#batch-form select{min-width:0;max-width:none;width:100%;height:36px;color:var(--ink);font-size:14px}
+.batch-run{display:flex;align-items:center;gap:12px;margin-top:20px}
+.batch-run div{flex:1;min-width:0;color:#6d728a;font-size:13px}
+.batch-run progress{display:block;appearance:none;accent-color:var(--purple);width:100%;margin-top:7px;height:6px;border:0;border-radius:9px;overflow:hidden}
+.batch-run progress::-webkit-progress-bar{background:var(--light)}
+.batch-run progress::-webkit-progress-value{background:var(--purple)}
+.batch-table{max-height:37dvh;overflow:auto;border:1px solid var(--edge);border-radius:10px;margin:18px 0 7px;user-select:text}
+.batch-table table{width:100%;border-spacing:0;text-align:right;white-space:nowrap;font-size:13px}
+.batch-table th,.batch-table td{padding:10px 9px}
+.batch-table th{font-size:12px;font-weight:600;color:#686f82;position:sticky;top:0;background:var(--light)}
+.batch-table .batch-linear{color:#6646db}
+.batch-table .batch-sum{color:#008576}
+.batch-table .batch-mix{color:#be5a16}
+.batch-table .batch-burst{color:#c92d55}
+.batch-table .batch-shared{color:#087e72}
+.batch-table td{border-top:1px solid var(--edge)}
+.batch-table tr:not([data-done]) td{color:var(--grey)}
+.batch-table td:first-child,.batch-table th:first-child{text-align:left;padding-left:14px}
+.batch-table tr:hover{background:#fafaff}
+#batch-results p{font-size:12px;color:var(--grey)}
+@media(max-width:640px){
+ #batch-dialog{padding:16px}
+ #batch-form fieldset{grid-template-columns:1fr 1fr}
+ .batch-run div{font-size:12px}
+ .batch-table th,.batch-table td{padding:8px}
+}

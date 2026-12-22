@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline'; worker-src 'self';">
+<title>信号世界</title>
+<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./batch.css">
+</head>
+<body>
+<header>
+ <div class="brand"><svg viewBox="0 0 40 40" width="38" height="38"><rect x="0" y="0" width="40" height="40" rx="12" fill="#6950e6"/><path d="M10 23 Q15 25 20 15 T30 17 M10 23 L22 29" fill="none" stroke="white" stroke-width="2.6"/><g fill="white"><circle cx="10" cy="23" r="4.2"/><circle cx="23" cy="29" r="3"/><circle cx="29" cy="15" r="4.2"/></g></svg>四向世界</div>
+ <div id="transport">
+   <button id="play" class="primary" title="运行 / 暂停（空格）"></button>
+   <button id="step" data-icon="step" title="单步（→）"></button>
+   <button id="reset" data-icon="reset" title="重新开始和回放"></button>
+   <i></i>
+   <div id="speeds"><button>0.5×</button><button>1×</button><button>2×</button><button>4×</button><button id="maxSpeed" class="chosen" title="以设备可用算力连续推进">全速</button></div>
+ </div>
+ <div id="headright">
+   <span id="runstate"><b></b><span id="state">运行中</span></span><time id="timer">00:00:00</time><i></i>
+   <button data-icon="help" id="help" title="操作说明"></button>
+   <button data-icon="sliders" id="settings" class="outline"><span>参数</span></button>
+   <button id="drawer" data-icon="chart" title="观测面板"></button>
+ </div>
+</header>
+<main>
+ <section id="arena">
+  <canvas id="field" tabindex="0" aria-label="二维信号世界，可以选中、拖动器件，拖动端口连线"></canvas>
+  <div class="float" id="tools">
+   <button class="chosen" id="choose" data-icon="cursor" title="选择与移动器件（V）"></button>
+   <button id="hand" data-icon="hand" title="平移画布（H）"></button><i></i>
+   <button id="layers" data-icon="layers" title="显示选项"></button>
+  </div>
+  <div id="modes" class="float">
+   <select id="mode" aria-label="可视化模式" title="选择视图 · 数字键 1～9"></select>
+   <button id="showKey" title="显示或隐藏图例" data-icon="legend"></button>
+  </div>
+  <div id="legend" class="float" hidden></div>
+  <div id="layeropts" class="float" hidden></div>
+  <div class="float" id="zoom">
+   <button id="minus" data-icon="minus" title="缩小"></button>
+   <button id="percent" title="重置缩放">100%</button>
+   <button id="plus" data-icon="plus" title="放大"></button><i></i>
+   <button id="fit" data-icon="fit" title="显示全部器件（F）"></button>
+  </div>
+  <div class="float" id="palette"></div>
+  <div id="performance" title="实际画布绘制帧率 · 每秒仿真步数"><span id="fps">— FPS</span><span id="steps">— 步/秒</span></div>
+  <div id="notice" hidden role="status"></div>
+ </section>
+ <aside id="side">
+   <div id="overview">
+    <div class="section top"><div class="title"><h2>世界概览</h2><button id="batch" class="outline" data-icon="parallel">并行实验</button></div>
+     <div class="pair" id="engineLine"><span id="engineState"></span><span class="seed" id="seed"></span></div>
+     <button id="driftBadge" class="full" title="查看漂移参数"></button>
+     <div id="stats"><div><label>器件</label><b id="count">0</b></div><div><label>连接</label><b id="links">0</b></div><div><label>活跃端口</label><b id="active">0</b></div></div>
+     <div id="metrics" class="pair"><span id="released">静默断开 0</span><span id="memory" title="仅含网格类型和朝向字节，不含器件与浏览器开销"></span></div>
+     <div id="burstStats" class="pair"><span id="bursts">自爆 0</span><span id="shared">已分配 0 MAV</span></div>
+     <div class="chartTitle">信号强度<span id="power"></span></div>
+     <canvas class="scope" id="trace" title="所有端口的瞬时信号绝对值之和"></canvas>
+     <div class="axis"><span>−6 s</span><span>−3 s</span><span>现在</span></div>
+    </div>
+    <div class="section"><div class="title"><h2>器件分布</h2></div>
+     <div id="strip"></div>
+     <div id="types"></div>
+     <button class="full" id="memoryBadge" title="查看锁存记忆，快捷键 0"></button>
+     <button class="full outline" id="memoryStudy">接线噪声 · 同种子对照</button>
+    <button class="full outline" id="emergence">涌现实验 · 降阈与自复制</button>
+    </div>
+    <div class="section logs"><div class="title"><h2>事件记录</h2><button id="more">全部</button></div>
+     <div id="log"></div>
+    </div>
+   </div>
+   <div id="inspection" hidden></div>
+   <div id="params" hidden></div>
+   <div id="events" hidden></div>
+ </aside>
+</main>
+<dialog id="modal"><div class="title"><h2 id="modalTitle"></h2><button id="close" data-icon="x" title="关闭"></button></div><div id="content"></div></dialog>
+<dialog id="labDialog" aria-label="涌现实验">
+  <button id="labClose" aria-label="关闭涌现实验" title="关闭实验，返回主世界" data-icon="x"></button>
+  <iframe title="涌现实验记录与重算"></iframe>
+</dialog>
+<script type="module" src="./ui.mjs"></script>
+</body>
+</html>

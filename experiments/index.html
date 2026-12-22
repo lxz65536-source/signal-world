@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'none'">
+<title>涌现实验 · 信号世界</title>
+<link rel="stylesheet" href="lab.css">
+<script defer src="results/replay.js"></script>
+<script defer src="lab.js"></script>
+</head>
+<body>
+<header>
+  <svg class="logo" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10"/><path d="M7 22L14 13L22 23L29 12"/><circle cx="14" cy="13" r="3"/><circle cx="22" cy="23" r="3"/></svg>
+  <h1>涌现实验</h1><span id="source"></span>
+</header>
+<main>
+  <nav aria-label="实验记录">
+    <button data-mode="hazard">降阈避灾</button><button data-mode="copy">结构复制</button>
+    <button data-mode="move">自发迁移</button><button data-mode="return">扰动恢复</button>
+    <button data-mode="joint">联合检验</button>
+  </nav>
+  <div class="layout">
+    <section class="stage">
+      <div class="heading">
+        <h2 id="heading"></h2>
+        <div id="choices">
+          <select id="profile" aria-label="降阈方案"><option value="main">周期降阈</option><option value="descending">逐轮加深</option><option value="stairs">连续不回升</option></select>
+          <select id="variant" aria-label="实验对照"></select>
+        </div>
+      </div>
+      <div id="legend"></div>
+      <div id="figure"><svg id="plot" role="img" aria-label="逐拍实验记录"></svg></div>
+      <div id="read"></div>
+      <div class="transport">
+        <button id="play" class="primary" aria-label="播放">播放</button>
+        <button id="back" aria-label="后退一拍">−1</button><button id="next" aria-label="前进一拍">+1</button>
+        <input id="seek" type="range" aria-label="选择拍数" step="1"><output for="seek" id="clock"></output>
+      </div>
+      <div id="jumps"></div>
+      <div id="edit" hidden><span id="point"></span><button id="remove">删除这台</button><button id="invert">翻转相位</button></div>
+    </section>
+    <aside>
+      <div class="body">
+        <h3 id="resultTitle"></h3>
+        <strong id="result"></strong>
+        <p id="finding"></p>
+        <dl id="detail"></dl>
+        <p id="caution"></p>
+      </div>
+      <form id="settings" hidden>
+        <div class="heading"><b>原生内核重算</b><button type="button" id="reset">还原记录</button></div>
+        <div class="inputs">
+          <label id="seedBox">随机种子<input id="seed" type="number" required min="0" max="4294967295"></label>
+          <label id="wordBox" hidden>人工输入 · 八位二进制<input id="word" type="text" inputmode="numeric" pattern="[01]{8}" maxlength="8" required disabled></label>
+          <label id="gap">间隔（拍）<select id="period"><option>19</option><option selected>25</option><option>31</option><option>37</option><option>55</option></select></label>
+          <button class="primary" id="run">重算</button>
+        </div>
+        <p id="status" role="status"></p>
+      </form>
+    </aside>
+  </div>
+  <details><summary>规则、判据与复核方式</summary><div id="method"></div></details>
+</main>
+</body>
+</html>

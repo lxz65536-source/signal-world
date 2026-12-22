@@ -1,0 +1,16 @@
+node_modules/
+__pycache__/
+*.py[cod]
+/core/build/
+/experiments/build/
+/tmp/
+/output/*
+!/output/实验回放.html
+!/output/pdf/
+/output/pdf/*
+!/output/pdf/实验总结.pdf
+*.log
+.env
+.env.*
+Thumbs.db
+.DS_Store

@@ -1,0 +1,17 @@
+{
+  "name": "signal-world",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Signal World — C++17 native engine + Electron WebGL 2 desktop lab",
+  "main": "desktop/main.cjs",
+  "scripts": {
+    "build:core": "node core/build.mjs",
+    "start": "node desktop/launch.cjs",
+    "test": "node --test core/core.test.mjs core/lab.test.mjs",
+    "test:ui": "node desktop/launch.cjs --ui-test"
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "node-api-headers": "^1.4.0"
+  }
+}
